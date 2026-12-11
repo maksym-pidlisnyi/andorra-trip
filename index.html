@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Лижі в Андоррі · Grandvalira · 31.01–04.02.2027</title>
-<meta name="description" content="План поїздки на Grandvalira для 7–8 людей: житло, бюджет, спа, активності, транспорт.">
+<title>Лижі в Андоррі · Grandvalira · 30.01–02.02.2027</title>
+<meta name="description" content="План поїздки на Grandvalira для 4 друзів: житло з 2 спальнями, прокат для новачків, бюджет, спа, транспорт з Барселони.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
 :root{
@@ -115,6 +115,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
 th{color:var(--ink-2);font-weight:600;font-size:13px}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.num{white-space:nowrap}
 
 /* calculator */
 .calc{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:20px}
@@ -151,7 +152,7 @@ select{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--bor
 .act .row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 
 /* timeline */
-.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media (max-width:760px){.tl{grid-template-columns:1fr}}
 .day .d{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
 .day .t{font-weight:650;font-size:16px;margin:2px 0 8px}
@@ -178,12 +179,13 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 <header class="hero">
   <div class="wrap">
     <h1>🎿 Лижі в Андоррі · Grandvalira</h1>
-    <p class="sub">Неділя 31.01 → четвер 04.02.2027 · 4 ночі · 7–8 друзів · ціле житло з 4 спальнями</p>
+    <p class="sub">Субота 30.01 → вівторок 02.02.2027 · 3 ночі, 3 дні катання · 4 друзі · ціле житло з 2 спальнями</p>
     <div class="stats">
-      <div class="stat"><div class="k">Дати</div><div class="v">31.01–04.02</div><div class="n">до Карнавалу й канікул</div></div>
-      <div class="stat"><div class="k">Житло</div><div class="v">від 490 €</div><div class="n">за ніч на всю групу</div></div>
-      <div class="stat"><div class="k">Ски-пас 4 дні</div><div class="v">278 €</div><div class="n">з людини, 2026/27</div></div>
-      <div class="stat"><div class="k">Разом з людини</div><div class="v" id="heroTotal">≈ 600 €</div><div class="n">житло + пас + Andbus</div></div>
+      <div class="stat"><div class="k">Дати</div><div class="v">30.01–02.02</div><div class="n">катаємось нд, пн, вт</div></div>
+      <div class="stat"><div class="k">Житло</div><div class="v">від 315 €</div><div class="n">за ніч на всіх, бюджет до 500 €</div></div>
+      <div class="stat"><div class="k">Ски-пас 3 дні</div><div class="v">199,50 €</div><div class="n">онлайн, на касі 208,50 €</div></div>
+      <div class="stat"><div class="k">Прокат 3 дні</div><div class="v">від 41 €</div><div class="n">лижі, черевики, палиці, шолом</div></div>
+      <div class="stat"><div class="k">Разом з людини</div><div class="v">≈ 565 €</div><div class="n">житло + пас + Andbus + прокат</div></div>
     </div>
   </div>
   <svg class="peaks" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
@@ -196,6 +198,7 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
   <div class="wrap">
     <a href="#plan">План</a>
     <a href="#housing">Житло</a>
+    <a href="#rental">Прокат і уроки</a>
     <a href="#budget">Бюджет</a>
     <a href="#villages">Селища</a>
     <a href="#spa">Спа</a>
@@ -211,54 +214,105 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 <!-- PLAN -->
 <section id="plan">
   <h2>Як може виглядати поїздка</h2>
-  <p class="lead">Чернетка, яку обговорюємо разом. Чому саме неділя–четвер: ночі з п'ятниці на неділю дорожчі, і житло біля підйомників на ці вихідні майже все зайняте. 6–9 лютого Карнавал, далі шкільні канікули у Британії та Франції.</p>
+  <p class="lead">Друзі прилітають у Барселону в суботу о 13:10 і летять назад у середу 03.02 о 15:20. Тому в Андоррі ми з вечора суботи до вечора вівторка, а останню ніч усі ночують у Барселоні.</p>
   <div class="tl">
-    <div class="card day"><div class="d">Нд · 31.01</div><div class="t">Приїзд</div><ul><li>Andbus з аеропорту BCN до Soldeu (~4 год 15 хв)</li><li>Заселення, супермаркет</li><li>Вечеря вдома</li></ul></div>
-    <div class="card day"><div class="d">Пн · 01.02</div><div class="t">Перший лижний день</div><ul><li>Лижі 9:00–17:00</li><li>Ті, хто не катається: снігоступи або упряжка</li><li>Апре-скі в L'Abarset</li></ul></div>
-    <div class="card day"><div class="d">Вт · 02.02</div><div class="t">Лижі + Caldea</div><ul><li>Лижі до обіду</li><li>Шопінг в Escaldes</li><li>Caldea 19:00–22:00 🧖</li></ul></div>
-    <div class="card day"><div class="d">Ср · 03.02</div><div class="t">Лижі на весь день</div><ul><li>Pas de la Casa / Grau Roig</li><li>Snake Gliss о 16:30 🛷</li><li>Сауна / джакузі</li></ul></div>
-    <div class="card day"><div class="d">Чт · 04.02</div><div class="t">Останній день</div><ul><li>Ранкове катання, якщо дозволяє виїзд</li><li>Andbus з Soldeu до BCN (рейси кожні 2 год)</li></ul></div>
+    <div class="card day"><div class="d">Сб · 30.01</div><div class="t">Приїзд</div><ul><li>Посадка в BCN о 13:10</li><li>Andbus з T1 о 14:45 (з T2 о 15:00) → Soldeu ~19:00</li><li>Забрати прокат до 20:00 або в неділю зранку</li><li>Супермаркет, вечеря вдома</li></ul></div>
+    <div class="card day"><div class="d">Нд · 31.01</div><div class="t">Перший день на лижах</div><ul><li>Груповий урок для новачків, 3 год (від 56 €)</li><li>Потім зона для новачків Espiolets</li><li>Caldea 19:00–22:00 🧖</li></ul></div>
+    <div class="card day"><div class="d">Пн · 01.02</div><div class="t">Лижі на весь день</div><ul><li>Зелені й сині траси біля Soldeu / El Tarter</li><li>Snake Gliss о 16:30 🛷</li><li>Апре-скі L'Abarset</li></ul></div>
+    <div class="card day"><div class="d">Вт · 02.02</div><div class="t">Останній день</div><ul><li>Катання до обіду, здати прокат</li><li>Andbus Soldeu 15:15 → Barcelona Diagonal 19:00 (або 17:15 → 21:00)</li><li>Ср 03.02 о 15:20 друзі вилітають з BCN</li></ul></div>
   </div>
-  <p class="small muted">Ски-пас на 4 дні можна розкласти як пн–чт або нд (після обіду)–ср. Як вирішимо, залежить від часу заїзду й виїзду.</p>
+  <p class="small muted">Ски-пас на 3 дні: неділя–вівторок. Субота йде на дорогу, тож пас на неї не потрібен.</p>
 </section>
 
 <!-- HOUSING -->
 <section id="housing">
-  <h2>Житло: ціле помешкання, 4+ спальні</h2>
-  <p class="lead">Перевірено 02.12.2026 на Airbnb, Booking.com, Holidu, HomeToGo, Vrbo та в місцевих агенціях. Ціна кожного варіанта — повна сума за 4 ночі (31.01–04.02.2027) для 8 гостей, з прибиранням і зборами, з його сторінки. Бюджет — до 1 000 € за ніч. <b>Деякі будинки є і на Booking, і на Airbnb, на Booking часто дешевше</b>, тому біля кожного варіанта показано всі платформи.</p>
+  <h2>Житло: ціле помешкання, 2 спальні</h2>
+  <p class="lead">Перевірено 11.12.2026 на Booking.com, Airbnb, Pierre &amp; Vacances, Holidu та HomeToGo. Ціна — повна сума за 3 ночі (30.01–02.02.2027) для 4 гостей, з податками й прибиранням, без входу в акаунт. Бюджет — до 1 500 € (500 €/ніч). <b>Ціни з Genius</b> (безкоштовний вхід у Booking) вказані окремо, вони на ~10% нижчі. Відстань до підйомника взята зі сторінки помешкання: на картках у пошуку Booking вона часто занижена.</p>
 
   <div class="card" style="margin-bottom:18px">
     <h3>Скільки коштує кожен варіант відносно бюджету</h3>
-    <p class="small muted" style="margin:0 0 10px">Разом за 4 ночі. Наведіть курсор на стовпчик, щоб побачити ціну за ніч і з людини. Найнижча ціна серед платформ. Вертикальна лінія — бюджет 4 000 € (1 000 €/ніч).</p>
+    <p class="small muted" style="margin:0 0 10px">Разом за 3 ночі, найнижча ціна серед платформ. Наведіть курсор на стовпчик, щоб побачити ціну за ніч і з людини. Вертикальна лінія — бюджет 1 500 €.</p>
     <div class="chart" id="priceChart"></div>
-    <div class="legend"><span><i style="background:var(--s1)"></i>Ціле житло з 4+ спальнями</span><span><i style="background:var(--s2)"></i>Компроміс (2 апартаменти або 3 спальні)</span><span><i style="background:var(--muted-bar)"></i>Понад бюджет</span></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>У бюджеті, пішки до підйомника</span><span><i style="background:var(--s2)"></i>У бюджеті, далі від підйомника або відстань не підтверджено</span><span><i style="background:var(--muted-bar)"></i>Понад бюджет</span></div>
     <details class="tbl"><summary>Показати таблицею</summary><div id="priceTable"></div></details>
   </div>
 
   <div class="filters" id="hFilters" role="group" aria-label="Фільтри житла">
     <button class="chip" aria-pressed="true" data-f="all">Усі</button>
-    <button class="chip" aria-pressed="false" data-f="full">✅ Повністю підходять</button>
+    <button class="chip" aria-pressed="false" data-f="budget">✅ У бюджеті</button>
     <button class="chip" aria-pressed="false" data-f="walk">🚶 Пішки до підйомника</button>
-    <button class="chip" aria-pressed="false" data-f="spa">🛁 Джакузі / спа</button>
-    <button class="chip" aria-pressed="false" data-f="compromise">⚠️ Дешевші компроміси</button>
+    <button class="chip" aria-pressed="false" data-f="cancel">↩️ Безкоштовне скасування</button>
+    <button class="chip" aria-pressed="false" data-f="spa">🛁 Джакузі / спа / сауна</button>
   </div>
-  <div class="callout small">Шукали також у Vrbo, Expedia/Hotels.com (капча), Interhome і Novasol (немає Андорри) та Pierre &amp; Vacances (дати не обираються). Andorra Resorts і soldeu.com показують ті самі пропозиції, що й Booking. Зайняті на наші дати: квартира біля трас El Tarter, пентхаус з басейном, Pleta 8B, AC Saüc. Casa Vella Popaire продається лише окремими невеликими квартирами і від 7 ночей.</div>
+  <div class="callout small">Що ще перевіряли. Vrbo показав перевірку на бота, тому одну квартиру в El Tarter не перевірено. Pierre &amp; Vacances у Pas de la Casa не дає обрати жодної дати в січні. Holidu показує переважно ті самі оголошення, що й Booking. Пропозиція Agoda через HomeToGo відкрилася з нулем результатів. Tarter Mountain Suites на ці дати нічого не має. Обмежень на заїзд у суботу чи мінімальної кількості ночей не трапилось.</div>
   <div class="grid g3" id="listings"></div>
+</section>
+
+<!-- RENTAL -->
+<section id="rental">
+  <h2>🎿 Прокат спорядження і уроки для новачка</h2>
+  <p class="lead">Ціни на 3 дні (нд 31.01 – вт 02.02) за повний комплект для дорослого новачка: лижі, черевики, палиці, шолом. Через <a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira" target="_blank" rel="noopener">Alpy</a> (колишній Alpinresorts) виходить на 20–50% дешевше, ніж на сайтах магазинів, і бронь можна безкоштовно скасувати. Окуляри й рукавиці в комплект не входять.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Ціна комплекту з людини</h3>
+      <p class="small muted" style="margin:0 0 10px">Наведіть курсор на стовпчик, щоб побачити, де магазин і що входить.</p>
+      <div class="chart" id="rentChart"></div>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Бронь через Alpy</span><span><i style="background:var(--s2)"></i>Сайт магазину або ваучер Grandvalira</span></div>
+      <div class="callout warn small">⚠️ У Zephyr черевики коштують 2,80 € — схоже на помилку на сайті, інші моделі там по 9,80 €. Навіть так комплект вийде ~48 €. Перевірте суму в кошику. Збір за бронювання не перевіряли.</div>
+    </div>
+    <div class="card">
+      <h3>Найкращий прокат у кожному селищі</h3>
+      <table>
+        <thead><tr><th>Селище</th><th>Магазин</th><th class="num">3 дні</th></tr></thead>
+        <tbody>
+          <tr><td>Pas de la Casa</td><td><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/pas-de-la-casa/zephyr-esports/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Zephyr Esports</a>, ~50–100 м від підйомників. Працює до 19:00<br><span class="small muted">або <a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/pas-de-la-casa/rentaski-80/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Rentaski 80</a> біля трас, 45 €</span></td><td class="num"><b>41,30 €</b></td></tr>
+          <tr><td>Soldeu</td><td><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/soldeu/shusski-55/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Shusski 55</a>, поруч із гондолою. У суботу до 20:00, є шафки</td><td class="num"><b>58,51 €</b></td></tr>
+          <tr><td>El Tarter</td><td><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/el-tarter/pic-negre-4/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Pic Negre 4</a> біля гондоли, є шафки<br><span class="small muted"><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/el-tarter/shusski-53/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Shusski 53</a> у готелі Euroski — 58,51 €, відстань не підтверджено</span></td><td class="num"><b>72 €</b></td></tr>
+          <tr><td>Canillo</td><td><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/canillo/pic-negre-9/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Pic Negre 9</a>, у будівлі гондоли</td><td class="num"><b>72 €</b></td></tr>
+          <tr><td>Encamp</td><td><a href="https://www.alpy.com/en/ski-rental/andorra/gran-valira/encamp/shusski-56/products?startDate=2027-01-31&endDate=2027-02-02" target="_blank" rel="noopener">Shusski 56</a>, поруч із Funicamp</td><td class="num"><b>58,51 €</b></td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:12px"><b>Забрати в суботу ввечері:</b> більшість магазинів видає прокат напередодні з 17:00 і працює до 20:00. Zephyr, Esport 2104 і Ski Pas 83 видають з 15:30, але Zephyr закривається о 19:00. Якщо приїдемо пізніше, забираємо в неділю з 08:00–08:30.</p>
+      <p class="small"><b>Шафки:</b> Grandvalira має шафки нагорі гондол Soldeu і Canillo та в El Tarter, 24–26 € на день. У магазинах Pic Negre шафка на 3 дні коштує 6–60 €.</p>
+    </div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Уроки</h3>
+      <table>
+        <thead><tr><th>Що</th><th class="num">З людини</th><th>Коли й де</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://www.grandvalira.com/en/schools/ski-lessons" target="_blank" rel="noopener">Груповий урок для новачків</a>, 3 год</td><td class="num"><b>від 56 €</b></td><td>Будь-який день, лише в Soldeu та El Tarter. На 31.01 місця були</td></tr>
+          <tr><td>Приватний урок, 2 год, на двох</td><td class="num"><b>69,25 €</b></td><td>130,50 € за першу людину + 8 € за кожну наступну</td></tr>
+          <tr><td>Груповий курс на кілька днів</td><td class="num">від 159 €</td><td>Починається лише в понеділок (у Soldeu та El Tarter ще й у суботу). Нам не підходить</td></tr>
+        </tbody>
+      </table>
+      <p class="small muted" style="margin-top:10px">На урок потрібен повний ски-пас. Пас для новачків у лижну школу не приймають.</p>
+    </div>
+    <div class="card">
+      <h3>Ски-пас і зони для новачків</h3>
+      <p class="small" style="margin:0 0 8px"><b>3 дні, 31.01–02.02:</b> 199,50 € онлайн, 208,50 € у касі.</p>
+      <p class="small" style="margin:0 0 8px"><b>Пас для новачків</b> діє лише на підйомниках у зонах для новачків і на один підйом гондолою. Його ціни онлайн немає, продається в касах гондол Soldeu, El Tarter і Canillo. Має сенс лише для того, хто катається без уроку.</p>
+      <p class="small" style="margin:0"><b>Зони для новачків:</b> Espiolets нагорі гондоли Soldeu, Forn нагорі гондоли Canillo, Riba Escorxada над El Tarter.</p>
+    </div>
+  </div>
 </section>
 
 <!-- BUDGET -->
 <section id="budget">
   <h2>Калькулятор: скільки це коштує мені</h2>
-  <p class="lead">Оберіть житло, кількість людей і дорогу, і калькулятор порахує суму з людини. Переліт, їжа та прокат спорядження не враховані.</p>
+  <p class="lead">Оберіть житло, дорогу, прокат і урок, і калькулятор порахує суму з людини, якщо нас четверо. Переліт до Барселони та їжа не враховані.</p>
   <div class="card calc">
     <div>
-      <div class="field"><label class="t" for="cHouse">Житло</label><select id="cHouse"></select></div>
-      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Скільки нас</span>
-        <div class="seg" data-k="people"><button data-v="7">7</button><button data-v="8" aria-pressed="true">8</button></div></div>
-      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Ски-пас</span>
-        <div class="seg" data-k="pass"><button data-v="0">Не катаюсь</button><button data-v="208.5">3 дні</button><button data-v="278" aria-pressed="true">4 дні</button></div></div>
-      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Дорога з Барселони (туди й назад)</span>
-        <div class="seg" data-k="transport"><button data-v="andbus" aria-pressed="true">Andbus до дверей</button><button data-v="bus">Direct Bus + L3</button><button data-v="transfer">Мінівен</button><button data-v="none">Свій варіант</button></div></div>
+      <div class="field"><label class="t" for="cHouse">Житло (3 ночі ÷ 4)</label><select id="cHouse"></select></div>
+      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Ски-пас на 3 дні</span>
+        <div class="seg" data-k="pass"><button data-v="0">Не катаюсь</button><button data-v="199.5" aria-pressed="true">Онлайн</button><button data-v="208.5">У касі</button></div></div>
+      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Дорога</span>
+        <div class="seg" data-k="transport"><button data-v="andbus" aria-pressed="true">Andbus: T1 → назад у місто</button><button data-v="andbusRT">Andbus: туди й назад з T1</button><button data-v="bus">Direct Bus + L3</button><button data-v="none">Свій варіант</button></div></div>
+      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Прокат на 3 дні</span>
+        <div class="seg" data-k="rent"><button data-v="auto" aria-pressed="true">Найдешевший поруч</button><button data-v="own">Своє спорядження</button></div></div>
+      <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Урок</span>
+        <div class="seg" data-k="lesson"><button data-v="0">Без уроку</button><button data-v="56" aria-pressed="true">Груповий, 3 год</button><button data-v="69.25">Приватний, на двох</button></div></div>
       <div class="field"><span class="t" style="display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:6px">Вечір у спа</span>
         <div class="seg" data-k="spa"><button data-v="0">Ні</button><button data-v="47" aria-pressed="true">Caldea Classic</button><button data-v="79">Caldea Premium</button></div></div>
     </div>
@@ -276,7 +330,7 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 <!-- VILLAGES -->
 <section id="villages">
   <h2>Де жити: порівняння селищ</h2>
-  <p class="lead">Для нашої групи найкраще підходять <b>El Tarter</b> (найбільше 4-кімнатних помешкань біля підйомника, безкоштовні парковки) і <b>Soldeu</b> (головна гондола, найбільше барів). Між ними їздить безкоштовний скі-бас.</p>
+  <p class="lead">Для новачків найзручніші <b>Soldeu</b> та <b>El Tarter</b>: лише там є групові уроки на один день, а нагорі гондол — зони для новачків. <b>Pas de la Casa</b> найдешевший і за житлом, і за прокатом, але на урок звідти доведеться їхати автобусом L4 (~25–30 хв). Між Soldeu та El Tarter їздить безкоштовний скі-бас.</p>
   <div class="grid g3" id="villageCards"></div>
   <p class="small muted">Шкали — суб'єктивна оцінка за результатами пошуку, а не офіційні дані.</p>
 </section>
@@ -284,7 +338,7 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 <!-- SPA -->
 <section id="spa">
   <h2>🧖 Спа, сауни й термальні джерела</h2>
-  <p class="lead">Найпростіше — <b>Caldea</b> в Escaldes: вечірній вхід з 19:00 до 22:00, туди й назад автобусом. Якщо нікуди не хочеться їхати — <b>Sport Wellness</b> у Soldeu, туди можна дійти пішки. На французькі басейни просто неба треба виділити окремий день з авто.</p>
+  <p class="lead">Найпростіше — <b>Caldea</b> в Escaldes: вечірній вхід з 19:00 до 22:00 (нд–чт), туди й назад автобусом. Найзручніше в неділю або понеділок. Якщо нікуди не хочеться їхати — <b>Sport Wellness</b> у Soldeu, туди можна дійти пішки. На французькі басейни просто неба треба виділити окремий день з авто.</p>
   <div class="grid g2">
     <div class="card">
       <h3>Ціна з людини за вхід</h3>
@@ -311,25 +365,24 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 
 <!-- FUN -->
 <section id="fun">
-  <h2>❄️ Для тих, хто не катається (і для всіх)</h2>
-  <p class="lead">Ціни Grandvalira та Roc Roi на сезон 2026/27, з людини, якщо не вказано інше.</p>
+  <h2>❄️ Не лише лижі</h2>
+  <p class="lead">Ціни Grandvalira та Roc Roi на сезон 2026/27, з людини, якщо не вказано інше. Якщо після уроку ноги скажуть «досить», ось чим зайнятися.</p>
   <div class="filters" id="aFilters" role="group" aria-label="Фільтри активностей">
     <button class="chip" aria-pressed="true" data-f="all">Усе</button>
     <button class="chip" aria-pressed="false" data-f="snow">На снігу</button>
     <button class="chip" aria-pressed="false" data-f="evening">Вечір</button>
     <button class="chip" aria-pressed="false" data-f="city">Місто й культура</button>
-    <button class="chip" aria-pressed="false" data-f="learn">Новачкам</button>
   </div>
   <div class="grid g3" id="acts"></div>
-  <div class="callout warn small">⚠️ Вечері в гірських ресторанах Grandvalira і Vodka Bar бронюють лише групи від 16–18 осіб. Для нас натомість підходять пакети Roc Roi з вечерею. Ковзанка в Canillo на ремонті. На уроки в лижній школі потрібен повний денний ски-пас.</div>
+  <div class="callout warn small">⚠️ Вечері в гірських ресторанах Grandvalira і Vodka Bar бронюють лише групи від 16–18 осіб. Для нас натомість підходять пакети Roc Roi з вечерею. Ковзанка в Canillo на ремонті.</div>
 </section>
 
 <!-- MAP -->
 <section id="map-s">
   <h2>🗺️ Мапа</h2>
-  <p class="lead">Позначки стоять приблизно, на рівні селища, а не точної адреси помешкання. Натисніть на позначку, щоб побачити деталі.</p>
+  <p class="lead">Позначки житла стоять приблизно, на рівні селища або вулиці, а не точної адреси. Натисніть на позначку, щоб побачити деталі.</p>
   <div id="map" role="region" aria-label="Мапа"></div>
-  <div class="legend"><span>🏠 Житло</span><span>🚡 Селище / підйомник</span><span>🧖 Спа</span><span>✈️ Аеропорт Барселони (BCN) — за межами мапи, ~200 км, ~3 год</span></div>
+  <div class="legend"><span>🏠 Житло в бюджеті</span><span>🏚️ Понад бюджет</span><span>🚡 Селище / підйомник</span><span>🧖 Спа</span><span>✈️ Аеропорт Барселони (BCN) — за межами мапи, ~200 км, ~3–4 год автобусом</span></div>
 </section>
 
 <!-- TRANSPORT -->
@@ -337,18 +390,18 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
   <h2>🚐 Як дістатися і як пересуватися</h2>
   <div class="grid g2">
     <div class="card">
-      <h3>З Барселони до Андорри</h3>
+      <h3>Барселона ⇄ Андорра</h3>
       <table>
-        <thead><tr><th>Варіант</th><th class="num">З людини, туди й назад</th><th>Коментар</th></tr></thead>
+        <thead><tr><th>Варіант</th><th class="num">З людини</th><th>Розклад на наші дати</th></tr></thead>
         <tbody>
-          <tr><td><b>⭐ <a href="https://www.andbus.ad/en" target="_blank" rel="noopener">Andbus</a> до дверей</b><br><span class="small muted">аеропорт T1/T2 → Soldeu / El Tarter</span></td><td class="num"><b>76 €</b><br><span class="small muted">45 € + 31 €</span></td><td>Без пересадок, ~4 год 15 хв. З T1 о 06:45, 08:45 … 22:45 (кожні 2 год), назад з Soldeu о 13:15, 15:15, 17:15… Лижі: подзвоніть заздалегідь, +376 803 789.</td></tr>
-          <tr><td><a href="https://www.andorradirectbus.es/en/" target="_blank" rel="noopener">Direct Bus</a> + автобус L3</td><td class="num">~72 €<br><span class="small muted">з Sants ~64 €</span></td><td>Пересадка в Andorra la Vella. З T1 о 07:30, 11:00, 13:00, 15:00, 17:30, 20:00, 23:00. Лижі можна, якщо є місце.</td></tr>
-          <tr><td>FlixBus</td><td class="num">~70 €</td><td>Ті самі автобуси Direct Bus, лише до Andorra la Vella. На лютий у продажу ще немає, розклад поки лише до 31.12.</td></tr>
-          <tr><td>ALSA з Barcelona Nord + L3</td><td class="num">~72 €</td><td>Лише з автовокзалу Nord. Лижі 5–10 €. Квитки на 4.02 з'являться ~5–6 грудня.</td></tr>
-          <tr><td>Приватний мінівен на 8</td><td class="num">154–193 €</td><td>~3 год до дверей. Andorra Resorts ~615 € в один бік (не підтверджено), Andbus 770 €.</td></tr>
-          <tr><td>2 орендовані авто</td><td class="num">~80–150 €</td><td>Оцінка. ~3 год. Потрібні багажники на дах, зимові шини або ланцюги.</td></tr>
+          <tr><td><b>⭐ <a href="https://www.andbus.ad/en" target="_blank" rel="noopener">Andbus</a> до дверей</b><br><span class="small muted">туди з аеропорту, назад до Barcelona Diagonal</span></td><td class="num"><b>87 €</b><br><span class="small muted">45 € + 42 €</span></td><td><b>Сб 30.01:</b> з T1 о 14:45, 16:45, 18:45, 20:45 (з T2 на 15 хв пізніше) → Soldeu через 4 год 15 хв, El Tarter на 5 хв раніше.<br><b>Вт 02.02:</b> із Soldeu о 13:15, 15:15, 17:15, 19:15 → Diagonal через 3 год 45 хв.</td></tr>
+          <tr><td>Andbus туди й назад з аеропорту</td><td class="num">76 €<br><span class="small muted">45 € + 31 €</span></td><td>Назад з Soldeu в ті самі години, у T1 о 17:30, 19:30, 21:30, 23:30. Знижка 31 € діє лише на зворотний рейс до аеропорту, не до Diagonal.</td></tr>
+          <tr><td><a href="https://www.andorradirectbus.es/en/" target="_blank" rel="noopener">Direct Bus</a> + автобус L3</td><td class="num">~77 €<br><span class="small muted">35 € + 32 € + L3</span></td><td><b>Сб:</b> з T1 о 15:00, 17:30, 20:00, 23:00 → Andorra la Vella (3 год 45 хв), далі L3 до Soldeu.<br><b>Вт:</b> з Andorra la Vella о 13:15, 15:15, 17:45, 20:15, 22:15 → Sants (3 год).</td></tr>
+          <tr><td>FlixBus</td><td class="num">—</td><td>Продає ті самі автобуси Direct Bus, лише до Andorra la Vella.</td></tr>
+          <tr><td>Авто напрокат на чотирьох</td><td class="num">—</td><td>~3 год. Не рахували. Потрібні зимові шини або ланцюги, у Soldeu платний паркінг.</td></tr>
         </tbody>
       </table>
+      <p class="small muted" style="margin-top:10px">Andbus: 20 кг багажу включено, додаткова сумка 6 € в один бік. Безкоштовне скасування більш ніж за 48 год. Лижі везти не треба, бо орендуємо на місці. Andbus до Pas de la Casa окремо не перевіряли.</p>
     </div>
     <div class="card">
       <h3>Усередині Андорри</h3>
@@ -359,7 +412,7 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
           <tr><td><b>L4</b> Pas de la Casa ↔ Andorra la Vella</td><td>через El Tarter, Soldeu, Escaldes. Кожні 30 хв + рейси о 22:00 і 23:00</td></tr>
           <tr><td><b>BN2</b>, нічний (нд–чт)</td><td>23:00, 23:40, 01:00. Чи зупиняється в Soldeu, уточніть</td></tr>
           <tr><td>Квиток</td><td><a href="https://bus.ad/tarifes/" target="_blank" rel="noopener">1,90–4,80 €</a></td></tr>
-          <tr><td>Таксі</td><td>Escaldes → Soldeu ~35–45 € за машину. Нам потрібні 2. Тел. +376 863 000</td></tr>
+          <tr><td>Таксі</td><td>Escaldes → Soldeu ~35–45 € за машину (нас четверо — вистачить однієї). Тел. +376 863 000</td></tr>
           <tr><td>Скі-бас</td><td>безкоштовно між El Tarter і Soldeu</td></tr>
         </tbody>
       </table>
@@ -381,65 +434,109 @@ footer{padding:40px 0 60px;color:var(--ink-2);font-size:13px}
 </main>
 
 <footer class="wrap">
-  Дані зібрано 30.11–02.12.2026 з Airbnb, Holidu, Grandvalira, Andorra Resorts, Caldea, bus.ad та сайтів спа. Перед бронюванням перевірте ціни й наявність. Booking.com і Vrbo не вдалося перевірити напряму.
+  Дані зібрано 11.12.2026 з Booking.com, Airbnb, Pierre &amp; Vacances, Holidu, HomeToGo, Alpy, сайтів прокатів, Grandvalira, Andbus, Direct Bus, Caldea, bus.ad та сайтів спа. Ціни й наявність змінюються, тож перед бронюванням перевірте їх ще раз.
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
-const BUDGET = 4000;
+const BUDGET = 1500, NIGHTS = 3, PEOPLE = 4;
 const fmt = n => Math.round(n).toLocaleString('uk-UA').replace(/ /g,' ') + ' €';
-const AB = id => `https://www.airbnb.com/rooms/${id}?adults=8&check_in=2027-01-31&check_out=2027-02-04`;
-const BK = slug => `https://www.booking.com/hotel/ad/${slug}.en-gb.html?checkin=2027-01-31&checkout=2027-02-04&group_adults=8&no_rooms=1&selected_currency=EUR`;
+const fmt2 = n => (Math.round(n*100)/100).toLocaleString('uk-UA',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2}) + ' €';
+const DATES = 'checkin=2027-01-30&checkout=2027-02-02&group_adults=4&group_children=0&no_rooms=1&selected_currency=EUR';
+const AB = id => `https://www.airbnb.com/rooms/${id}?check_in=2027-01-30&check_out=2027-02-02&adults=4`;
+const BK = slug => `https://www.booking.com/hotel/ad/${slug}.en-gb.html?${DATES}`;
 
-// Prices: 4-night totals for 31.01–04.02.2027, 8 adults, read on each listing page on 02.12.2026.
+// Cheapest beginner pack (skis, boots, poles, helmet) for 3 days, by area, verified 11.12.2026.
+const RENT = {
+  pas:    {shop:'Zephyr Esports (Alpy)', v:41.30},
+  soldeu: {shop:'Shusski 55 біля гондоли (Alpy)', v:58.51},
+  tarter: {shop:'Shusski 53 (Alpy), або Pic Negre 4 біля гондоли за 72 €', v:58.51},
+  encamp: {shop:'Shusski 56 біля Funicamp (Alpy)', v:58.51},
+  canillo:{shop:'Pic Negre 9 у будівлі гондоли (Alpy)', v:72},
+};
+
+// Prices: 3-night totals for 30.01–02.02.2027, 4 adults, incl. taxes and cleaning, read on 11.12.2026.
 const LISTINGS = [
-  {id:'kotki', name:'Xalet Kotki', village:'Canillo', bd:5, ba:6.5, sleeps:10, full:true, ll:[42.5665,1.6005],
-   offers:[{p:'Airbnb', total:1960, url:AB('1830579559195897148')}], alt:'28.01–01.02: 3 360 €',
-   dist:'250 м до входу в Grandvalira (сектор Canillo)', walk:true, parking:'Безкоштовний паркінг',
-   rating:'Нове оголошення, ще без відгуків. Господар — Superhost, 4.97 (70) на інших помешканнях', star:'Найдешевше',
-   extra:'Податку в розрахунку не видно, уточніть', tags:['walk']},
-  {id:'grained', name:'Grained duplex penthouse', village:'Soldeu', bd:4, ba:3, sleeps:10, full:true, ll:[42.5780,1.6650],
-   offers:[{p:'Airbnb', total:2180, url:AB('3113183')}], alt:'28.01–01.02: зайнято',
-   dist:'~10 хв пішки до трас (з відгуку). Господар пише: «1 хв авто»', walk:false, parking:'Безкоштовний паркінг',
-   rating:'Airbnb 4.45 (73)', extra:'Кухня, до 10 гостей', tags:[]},
-  {id:'jacuzzi', name:'Jacuzzi & панорамні види (AndStay)', village:"Bordes d'Envalira", bd:4, ba:2, sleeps:10, full:true, ll:[42.5640,1.6860],
-   offers:[{p:'Booking', total:2490, url:BK('jacuzzi-terraza-vistas-panoramicas-a-grandvalira-andbnb')},{p:'Airbnb', total:2853, url:AB('1547117149985282059')}],
-   alt:'28.01–01.02: 3 813 € (Booking)', dist:'За даними Booking — 250 м до Pla de les Pedres (Grau Roig). Airbnb пише «5 хв авто»', walk:null,
-   parking:'Безкоштовний гараж (вузький, висота до 2 м)', rating:'Booking 9.5 (103) · Airbnb 4.96 (67)',
-   extra:'🛁 Джакузі. 90 м², 4 з 8 спальних місць — двоярусні', tags:['spa']},
-  {id:'aldosa', name:'Ático / Penthouse для 12 (AndStay)', village:"L'Aldosa de Canillo", bd:4, ba:2, sleeps:12, full:true, ll:[42.5760,1.6300],
-   offers:[{p:'Booking', total:2594, url:BK('atico-para-12-personas-con-vistas-panoramicas-i-andbnb')},{p:'Airbnb', total:2997, url:AB('1428258394315205732')}],
-   alt:'28.01–01.02: зайнято', dist:'1,3 км, 3 хв авто до підйомника', walk:false, parking:'Гараж на 2 авто',
-   rating:'Booking 9.4 (15) · Airbnb 4.98 (52)', extra:'197 м², 3-й поверх без ліфта. На Booking оплата переказом до заїзду', tags:[]},
-  {id:'spacious', name:'Spacious Stay / Refugio Eslalom', village:'Soldeu', bd:5, ba:3, sleeps:9, full:true, ll:[42.5750,1.6710],
-   offers:[{p:'Airbnb', total:2967, url:AB('39173169')},{p:'Booking', total:3148, url:BK('apartamento-eslalom')}],
-   alt:'28.01–01.02: зайнято', dist:'650 м, ~12 хв пішки до гондоли Soldeu', walk:false, parking:'2 криті паркомісця',
-   rating:'Airbnb 4.83 (58) · Booking 10 (4)', extra:'Камін, автобус за 1 хв', tags:[]},
-  {id:'encamp', name:'Andorran House / Casa Andorrana', village:'Encamp', bd:4, ba:2.5, sleeps:8, full:true, ll:[42.5350,1.5810],
-   offers:[{p:'Booking', total:3569, url:BK('casa-andorrana-a-pie-de-todo-encamp'), note:'ціна для Genius, без входу в акаунт ~3 975 €'},{p:'Airbnb', total:3832, url:AB('928210417389086167')}],
-   alt:'28.01–01.02: 3 644 € (Booking) / 3 912 € (Airbnb)', dist:'200–600 м до гондоли Funicamp (довгий підйом до сектору Grau Roig)', walk:true,
-   parking:'2 паркомісця', rating:'Airbnb 4.96 (76) · Booking 9.3 (60)', extra:'Цілий будинок', tags:['walk']},
-  {id:'pleta', name:'Pleta del Tarter Cabin', village:'El Tarter', bd:4, ba:2, sleeps:8, full:true, ll:[42.5815,1.6490],
-   offers:[{p:'Airbnb', total:4672, url:AB('1541900562918167115')}], alt:'',
-   dist:'~5 хв пішки до підйомників El Tarter', walk:true, parking:'Безкоштовний паркінг',
-   rating:'Airbnb 4.89 (9)', extra:'165 м², камін, тераса. Трохи дорожче за бюджет', tags:['walk']},
-  // Compromises: cheaper, but not one place with 4 bedrooms
-  {id:'pv', name:'Pierre & Vacances El Tarter (3 спальні)', village:'El Tarter', bd:3, ba:null, sleeps:8, full:false, ll:[42.5790,1.6545],
-   offers:[{p:'Booking', total:1834, url:BK('pierre-amp-vacances-el-tarter'), note:'без повернення коштів; з безкоштовним скасуванням 1 990 €'}],
-   alt:'28.01–01.02: 3 689 €', dist:'300 м до підйомника El Tarter', walk:true, parking:'—',
-   rating:'Booking 8.4 (1 804)', extra:'⚠️ Лише 3 спальні. Туристичний збір платиться на місці', tags:['walk','compromise']},
-  {id:'solana', name:'La Solana Apartaments & Spa (2 × 2 спальні)', village:'Encamp', bd:4, ba:2, sleeps:8, full:false, ll:[42.5365,1.5845],
-   offers:[{p:'Booking', total:1956, url:BK('la-solana-apartaments'), note:'ціна для Genius, без входу в акаунт ~2 166 €'}],
-   alt:'', dist:'200 м до гондоли Funicamp', walk:true, parking:'—',
-   rating:'Booking 7.9 (813)', extra:'⚠️ Два окремі апартаменти. Спа в комплексі', tags:['walk','spa','compromise']},
-  {id:'molleres', name:'Apartaments VM Molleres (2 × 2 спальні)', village:'Soldeu', bd:4, ba:4, sleeps:8, full:false, ll:[42.5772,1.6695],
-   offers:[{p:'Booking', total:3143, url:BK('prat-molleres'), note:'ціна для Genius, без входу в акаунт ~3 510 €'}],
-   alt:'28.01–01.02: 3 322 €', dist:'450 м до гондоли Soldeu', walk:true, parking:'—',
-   rating:'Booking 8.3 (1 018)', extra:'⚠️ Два окремі апартаменти', tags:['walk','compromise']},
-  {id:'tarter', name:'Tarter Mountain Suites (2 апартаменти)', village:'El Tarter', bd:4, ba:null, sleeps:8, full:false, ll:[42.5802,1.6505],
-   offers:[{p:'Booking', total:3949, url:BK('tarter-mountain-suites')}],
-   alt:'28.01–01.02: від 5 ночей', dist:'250 м до підйомника El Tarter', walk:true, parking:'—',
-   rating:'Booking 8.5 (2 950)', extra:'⚠️ Два окремі апартаменти, є камін', tags:['walk','compromise']},
+  {id:'maia', name:'Maia Pedrous', short:'Maia Pedrous', village:'Pas de la Casa', area:'pas', bd:2, ba:2, ll:[42.5428,1.7322],
+   offers:[{p:'Booking', total:944, url:BK('agence-pedrous'), note:'безкоштовне скасування до 31.12, оплата на місці'}],
+   dist:'Els Pioners 200 м, можна заїхати на лижах до дверей', walk:true, cancel:true, parking:'Паркінгу немає',
+   rating:'Booking 8.1 (44)', star:'Найдешевше біля траси',
+   extra:'Одна спальня з двоспальним ліжком, друга з односпальним і двоярусним. Прокат і каса ски-пасів у будівлі', tags:['walk','cancel']},
+  {id:'solana', name:'La Solana Apartaments & Spa', short:'La Solana & Spa', village:'Encamp', area:'encamp', bd:2, ba:1, ll:[42.5365,1.5845],
+   offers:[{p:'Booking', total:971, url:BK('la-solana-apartaments'), note:'без повернення. Зі скасуванням до 31.12 — 992 €. З Genius 877 € / 895 €'}],
+   dist:'200 м до гондоли Funicamp (довгий підйом до трас)', walk:true, cancel:false, parking:'Гараж 15 €/день',
+   rating:'Booking 7.9 (804)', extra:'🧖 Спа в комплексі. Обидві спальні з двома односпальними ліжками', tags:['walk','spa']},
+  {id:'cosy', name:'SOLDEU cosy home', short:'Soldeu cosy home', village:'Soldeu', area:'soldeu', bd:2, ba:1, ll:[42.5775,1.6628],
+   offers:[{p:'Booking', total:994, url:BK('pleta-de-soldeu'), note:'без повернення. Зі скасуванням до 31.12 — 1 045 €. З Genius 897 €'}],
+   dist:'~700 м до гондоли Soldeu (у пошуку Booking написано 250 м)', walk:false, cancel:false, parking:'Безкоштовний гараж',
+   rating:'Booking 9.0 (40)', extra:'70 м², ліфт. Двоспальне ліжко + два односпальні, диван', tags:[]},
+  {id:'areny', name:'P&C Areny', short:'P&C Areny', village:'Canillo', area:'canillo', bd:2, ba:2, ll:[42.5662,1.6000],
+   offers:[{p:'Booking', total:1015, url:BK('apartamentos-areny'), note:'безкоштовне скасування до 16.01, оплата на місці'}],
+   dist:'400 м до гондоли Canillo', walk:true, cancel:true, parking:'Безкоштовний паркінг',
+   rating:'Booking 8.8 (112)', star:'Гнучке скасування',
+   extra:'2 ванні, 65 м². Каса ски-пасів на місці', tags:['walk','cancel']},
+  {id:'ransol', name:'Enjoy nature / Disfruta de la Naturaleza', short:'Enjoy nature, Ransol', village:'Ransol (Canillo)', area:'tarter', bd:2, ba:1, ll:[42.58133,1.6371],
+   offers:[{p:'Airbnb', total:1090, url:AB('51123501'), note:'знижка з 1 236 €'},{p:'Booking', total:1269, url:BK('apt-new-terrace-river-view-2hb-wifi-netflix'), note:'без повернення. З Genius 1 153 €'}],
+   dist:'1,1–1,4 км до El Tarter, потрібен автобус або скі-бас', walk:false, cancel:false, parking:'Платна парковка поруч (~11 €/ніч)',
+   rating:'Airbnb 4.9 (106) · Booking 9.5 (54)',
+   extra:'Схоже, це те саме помешкання на двох платформах — звірте фото. Пральна машина, балкон, вид на річку', tags:[]},
+  {id:'jacuzzi', name:'Jacuzzi & панорамні види (AndStay)', short:'Jacuzzi AndStay', village:"Bordes d'Envalira", area:'soldeu', bd:2, ba:2, ll:[42.5640,1.6860],
+   offers:[{p:'Booking', total:1108, url:BK('jacuzzi-terraza-vistas-panoramicas-a-grandvalira-andbnb'), note:'лише без повернення коштів'}],
+   dist:'Booking пише: 250–350 м до Pla de les Pedres. Чи можна дійти до трас пішки, перевірте', walk:null, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 9.5 (105)', extra:'🛁 Власне джакузі. Прибирання 80 € уже в ціні', tags:['spa']},
+  {id:'funny', name:'Funny Mountain Escape', short:'Funny Mountain Escape', village:'Ransol (Canillo)', area:'tarter', bd:2, ba:1, ll:[42.58338,1.63641],
+   offers:[{p:'Airbnb', total:1215, url:AB('911684127311904876')}],
+   dist:'~1,1 км до гондоли El Tarter, автобус або скі-бас', walk:false, cancel:null, parking:'Платна парковка поруч',
+   rating:'Airbnb 4.96 (47)', extra:'Посудомийка, настільні ігри. Пральної машини немає', tags:[]},
+  {id:'pv', name:'Pierre & Vacances El Tarter', short:'Pierre & Vacances', village:'El Tarter', area:'tarter', bd:2, ba:1, ll:[42.5790,1.6545],
+   offers:[{p:'P&V напряму', total:1246, url:'https://www.pierreetvacances.com/gb-en/fp_ONT_self-catering-residence-andorra-el-tarter?season=WINTER&duree=3&dated=2027-01-30&dateuser=1&nba=4&nbc=0&nbb=0', note:'без повернення. Гнучкий тариф до 15.01 — 1 354 €. Туристичний збір ~25 € окремо'}],
+   dist:'400 м до трас (через гондолу)', walk:true, cancel:false, parking:'15 €/день',
+   rating:'Google 4.1/5 (590)', extra:'Спальня з двоспальним ліжком і спальня з двоярусним, диван у вітальні. Рецепція працює не цілодобово. На Booking лише 3-кімнатний за 1 794 €', tags:['walk']},
+  {id:'prober', name:'Prober Apartaments', short:'Prober, Encamp', village:'Encamp', area:'encamp', bd:2, ba:1, ll:[42.5348,1.5805],
+   offers:[{p:'Booking', total:1266, url:BK('apartamento-acogedor-amp-centrico-en-encamp-6pax-l-prober-apartaments'), note:'без повернення. З Genius 1 149 €. Зі скасуванням до 16.01 — 1 396 €'}],
+   dist:'550 м до Funicamp', walk:true, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 8.7 (лише 7 відгуків)', extra:'Дві спальні з двоспальними ліжками, 80 м², балкон', tags:['walk']},
+  {id:'balcon', name:'Balcón y vistas en Ransol (AndStay)', short:'Balcón Ransol', village:'Ransol (Canillo)', area:'tarter', bd:2, ba:1, ll:[42.5825,1.6390],
+   offers:[{p:'Booking', total:1344, url:BK('rodeado-de-naturaleza-junto-a-rutas-de-senderismo-i-andbnb'), note:'без повернення'}],
+   dist:'1,1 км до El Tarter (у пошуку Booking написано 250 м)', walk:false, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 9.7 (3)', extra:'Двоспальне ліжко + два односпальні, 62 м²', tags:[]},
+  {id:'molla', name:'Borda del Molla', short:'Borda del Molla', village:'біля Encamp', area:'encamp', bd:2, ba:1, ll:[42.53431,1.61029],
+   offers:[{p:'Airbnb', total:1368, url:AB('12420642')}],
+   dist:'~2,3 км до Funicamp, потрібне авто або таксі', walk:false, cancel:null, parking:'Безкоштовний паркінг',
+   rating:'Airbnb 5.0 (52)', extra:'Камін на дровах, сад, пральна та сушильна машини', tags:[]},
+  {id:'riu', name:"Apartaments Riu d'Incles", short:"Riu d'Incles", village:'Incles (Canillo)', area:'soldeu', bd:2, ba:1, ll:[42.5850,1.6650],
+   offers:[{p:'Booking', total:1390, url:BK('can-pep-apartment'), note:'частково повертається. З Genius 1 253 €'}],
+   dist:'650 м до Canaro, 1,4 км до Soldeu', walk:false, cancel:false, parking:'Паркінгу немає',
+   rating:'Booking 8.0 (89)', extra:'У другій спальні двоярусне ліжко', tags:[]},
+  {id:'pratbaix', name:'Prat de Baix', short:'Prat de Baix', village:"Bordes d'Envalira", area:'soldeu', bd:2, ba:1, ll:[42.5652,1.6900],
+   offers:[{p:'Booking', total:1427, url:BK('prat-de-baix-bordas-d-envalira'), note:'без повернення. З Genius 1 300 €'}],
+   dist:'Booking пише: 200 м до Pla de les Pedres. Перевірте, як дійти до трас', walk:null, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 8.8 (19)', extra:'🧖 Сауна. У другій спальні два двоярусні ліжка', tags:['spa']},
+  {id:'molleres', name:'Apartaments VM Molleres', short:'VM Molleres', village:'Soldeu', area:'soldeu', bd:2, ba:2, ll:[42.5772,1.6695],
+   offers:[{p:'Booking', total:1480, url:BK('prat-molleres'), note:'без повернення. З Genius 1 335 €. Зі скасуванням до 23.01 — 1 642 €'}],
+   dist:'450 м до гондоли Soldeu', walk:true, cancel:false, parking:'10 €/день',
+   rating:'Booking 8.3 (1 019)', extra:'2 ванні, 62 м². Велике апарт-готель', tags:['walk']},
+  {id:'atico', name:'Ático Dúplex, Vall d\'Incles', short:'Ático Dúplex Incles', village:'Incles (Canillo)', area:'soldeu', bd:2, ba:1, ll:[42.5880,1.6670],
+   offers:[{p:'Booking', total:1496, url:BK('especial-familias-valle-incles-cani'), note:'без повернення. З Genius 1 357 €'}],
+   dist:'1,1 км до Canaro 2, потрібне авто або автобус', walk:false, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 9.7 (24)', extra:'Двоспальне ліжко + два односпальні, диван', tags:[]},
+  {id:'vrbo', name:'Квартира біля трас El Tarter (Vrbo)', short:'Vrbo, El Tarter', village:'El Tarter', area:'tarter', bd:2, ba:null, ll:[42.5805,1.6515],
+   offers:[{p:'Vrbo', total:1498, url:'https://www.vrbo.com/en-gb/p11950945?startDate=2027-01-30&endDate=2027-02-02&adults=4', note:'ціна з картки HomeToGo'}],
+   dist:'Картка HomeToGo: 150 м до підйомника', walk:null, cancel:true, parking:'—', unverified:true,
+   rating:'—', extra:'⚠️ Ціну й деталі не перевірено: Vrbo показав перевірку на бота. Відкрийте у звичайному браузері', tags:['cancel']},
+  // Over budget, for reference
+  {id:'inclesdup', name:'Incles Valley Views Duplex', short:'Incles Duplex', village:'Incles (Soldeu)', area:'soldeu', bd:2, ba:1, ll:[42.5866,1.6664],
+   offers:[{p:'Airbnb', total:1612, url:AB('53012954'), note:'знижка з 1 820 €'}],
+   dist:'~1 км до гондоли Soldeu', walk:false, cancel:null, parking:'Безкоштовний гараж',
+   rating:'Airbnb 4.95 (264)', extra:'Пральна та сушильна машини, швидкий Wi-Fi, електрокамін', tags:[]},
+  {id:'naturaleza', name:'Naturaleza en Soldeu', short:'Naturaleza Soldeu', village:'Soldeu', area:'soldeu', bd:2, ba:1, ll:[42.5765,1.6615],
+   offers:[{p:'Booking', total:1554, url:BK('esquiar-en-soldeu-new-apt-5pax-20-descuento'), note:'без повернення. З Genius 1 409 € — тоді в бюджеті'}],
+   dist:'800 м до гондоли Soldeu', walk:false, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 9.5 (62)', extra:'У другій спальні двоярусне ліжко', tags:[]},
+  {id:'floc', name:'Apartaments El Floc', short:'El Floc', village:'El Tarter', area:'tarter', bd:2, ba:2, ll:[42.5800,1.6500],
+   offers:[{p:'Booking', total:1920, url:BK('apartaments-el-floc'), note:'без повернення. З Genius 1 731 €'}],
+   dist:'350 м до El Tarter, можна заїхати на лижах до дверей', walk:true, cancel:false, parking:'Безкоштовний паркінг',
+   rating:'Booking 8.8 (751)', extra:'Найближче до трас у El Tarter, але дорожче. Схожі за ціною: Avet A/B (El Tarter) і Refugis Francolí (Canillo), ~1 710–1 731 €', tags:['walk']},
 ];
 LISTINGS.forEach(l => { l.offers.sort((a,b)=>a.total-b.total); l.total = l.offers[0].total; });
 
@@ -447,28 +544,31 @@ LISTINGS.forEach(l => { l.offers.sort((a,b)=>a.total-b.total); l.total = l.offer
 function listingCard(l){
   const over = l.total - BUDGET;
   const priceBadge = over <= 0 ? '<span class="badge ok">✓ У бюджеті</span>' : `<span class="badge bad">↑ +${fmt(over)} понад бюджет</span>`;
-  const fitBadge = l.full ? '<span class="badge ok">🏠 Ціле житло, 4+ спальні</span>' : '<span class="badge warn">⚠️ Компроміс</span>';
+  const cancelBadge = l.cancel === true ? '<span class="badge ok">↩️ Безкоштовне скасування</span>'
+                    : l.cancel === false ? '<span class="badge">🔒 Найдешевший тариф без повернення</span>'
+                    : '<span class="badge">Умови скасування — на сторінці</span>';
   const walkBadge = l.walk === true ? '<span class="badge ok">🚶 Пішки до підйомника</span>'
-                  : l.walk === false ? '<span class="badge">🚗 Авто або довша прогулянка</span>'
+                  : l.walk === false ? '<span class="badge">🚌 Автобус або довша прогулянка</span>'
                   : '<span class="badge warn">❓ Відстань уточнити</span>';
+  const verBadge = l.unverified ? '<span class="badge bad">❓ Ціну не перевірено</span>' : '';
   const offers = l.offers.map((o,i)=>`<a class="offer${i===0?' best':''}" href="${o.url}" target="_blank" rel="noopener">
       <span>${o.p}${i===0 && l.offers.length>1 ? ' · найдешевше' : ''}</span><b>${fmt(o.total)}</b></a>${o.note?`<div class="small muted" style="margin:-2px 0 4px">${o.note}</div>`:''}`).join('');
   return `<article class="card listing">
     ${l.star ? `<span class="star">⭐ ${l.star}</span>` : ''}
     <div class="top">
       <div><h3>${l.name}</h3><div class="muted small">📍 ${l.village}</div></div>
-      <div><div class="price">${fmt(l.total)}</div><div class="pn">${fmt(l.total/4)} / ніч<br>≈ ${fmt(l.total/8)} з людини</div></div>
+      <div><div class="price">${fmt(l.total)}</div><div class="pn">${fmt(l.total/NIGHTS)} / ніч<br>≈ ${fmt(l.total/PEOPLE)} з людини</div></div>
     </div>
-    <div class="facts"><span>🛏 <b>${l.bd}</b> спалень</span>${l.ba?`<span>🛁 <b>${l.ba}</b> ванні</span>`:''}<span>👥 до <b>${l.sleeps}</b></span></div>
-    <div class="badges">${priceBadge}${fitBadge}${walkBadge}</div>
-    <div class="small">🚡 ${l.dist}<br>🅿️ ${l.parking}<br>⭐ ${l.rating}<br>✨ ${l.extra}${l.alt?`<br>📅 ${l.alt}`:''}</div>
+    <div class="facts"><span>🛏 <b>${l.bd}</b> спальні</span>${l.ba?`<span>🛁 <b>${l.ba}</b> ${l.ba>1?'ванні':'ванна'}</span>`:''}<span>🎿 прокат від <b>${fmt2(RENT[l.area].v)}</b></span></div>
+    <div class="badges">${priceBadge}${walkBadge}${cancelBadge}${verBadge}</div>
+    <div class="small">🚡 ${l.dist}<br>🅿️ ${l.parking}<br>⭐ ${l.rating}<br>✨ ${l.extra}</div>
     <div class="offers">${offers}</div>
   </article>`;
 }
 function renderListings(f){
   const el = document.getElementById('listings');
-  const rows = LISTINGS.filter(l => f==='all' ? true : f==='full' ? (l.full && l.total<=BUDGET) : f==='walk' ? l.walk===true : l.tags.includes(f))
-                       .sort((a,b)=>(b.full-a.full)||(a.total-b.total));
+  const rows = LISTINGS.filter(l => f==='all' ? true : f==='budget' ? l.total<=BUDGET : f==='walk' ? l.walk===true : l.tags.includes(f))
+                       .sort((a,b)=>((a.total>BUDGET)-(b.total>BUDGET))||(a.total-b.total));
   el.innerHTML = rows.map(listingCard).join('') || '<p class="muted">Нічого не знайдено.</p>';
 }
 function wireChips(id, fn){
@@ -519,19 +619,35 @@ function hbar(el, rows, opt){
     h.addEventListener('mouseleave', () => tip.style.opacity = 0);
   });
 }
+const RENTALS = [
+  {label:'Zephyr Esports', value:41.30, alpy:true, tip:'<b>Zephyr Esports · Pas de la Casa</b>~50–100 м від підйомників, працює до 19:00<br>Лижі 30,10 + черевики 2,80 + шолом 8,40 €'},
+  {label:'Rentaski 80', value:45.00, alpy:true, tip:'<b>Rentaski 80 · Pas de la Casa</b>Біля трас, −50% через Alpy<br>Лижі 30,75 + черевики 5,75 + шолом 8,50 €'},
+  {label:'Esport 2104', value:49.50, alpy:true, tip:'<b>Esport 2104 · Pas de la Casa</b>Plaça dels Vaquers, ~250 м від підйомників'},
+  {label:'Ski Pas 83', value:53.20, alpy:true, tip:'<b>Ski Pas 83 · Pas de la Casa</b>Plaça dels Vaquers 13'},
+  {label:'Casa Esqui', value:54.27, alpy:true, tip:'<b>Casa Esqui · Pas de la Casa</b>5 м від підйомника Solana<br>Лижі й черевики 34,17 €, шолом 20,10 €'},
+  {label:'Shusski 55 / 53 / 56', value:58.51, alpy:true, tip:'<b>Shusski · Soldeu, El Tarter, Encamp</b>У Soldeu поруч із гондолою, в Encamp біля Funicamp<br>−35% через Alpy'},
+  {label:'Pic Negre 8 / 4 / 9', value:72, alpy:true, tip:'<b>Pic Negre · Soldeu, El Tarter, Canillo</b>Біля гондол, у Canillo в будівлі гондоли'},
+  {label:'Pic Negre, свій сайт', value:76.40, tip:'<b>picnegre.com</b>58,40 € + шолом 18 €. Чи входять палиці, неясно'},
+  {label:'Viladomat Funicamp', value:77.36, tip:'<b>Viladomat · Encamp</b>У будівлі Funicamp, −15% на своєму сайті'},
+  {label:'Ваучер Grandvalira', value:95, tip:'<b>Офіційний ваучер Grandvalira</b>73 € лижі, черевики, палиці + 22 € шолом<br>Як у магазині без знижки'},
+  {label:'Esports Pirot, Canillo', value:103.70, tip:'<b>Esports Pirot · Canillo</b>У будівлі гондоли. Онлайн 103,70 €, на місці ~95 €'},
+];
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 function drawCharts(){
-  const priced = LISTINGS.filter(l=>l.total).sort((a,b)=>a.total-b.total);
+  const priced = [...LISTINGS].sort((a,b)=>a.total-b.total);
   const narrow = window.innerWidth < 640;
   hbar(document.getElementById('priceChart'), priced.map(l => ({
-    label: (narrow && l.name.length>22 ? l.name.slice(0,21)+'…' : l.name),
+    label: l.short,
     value: l.total,
-    color: l.total > BUDGET ? 'var(--muted-bar)' : l.full ? 'var(--s1)' : 'var(--s2)',
-    tip: `<b>${l.name}</b>${l.village}${l.full?'':' · компроміс'}<br>${l.offers.map(o=>o.p+': '+fmt(o.total)).join(' · ')}<br>${fmt(l.total/4)}/ніч · ≈ ${fmt(l.total/8)} з людини (8 осіб)<br>${l.dist}`
-  })), {aria:'Ціна житла за 4 ночі', ref:BUDGET, refLabel:'Бюджет 4 000 €', ticks:[0,1000,2000,3000,4000,5000], tickFmt:t=>(t/1000)+'k €', valFmt:fmt, max:5200, padL: narrow?170:290});
+    color: l.total > BUDGET ? 'var(--muted-bar)' : l.walk===true ? 'var(--s1)' : 'var(--s2)',
+    tip: `<b>${l.name}</b>${l.village}<br>${l.offers.map(o=>o.p+': '+fmt(o.total)).join(' · ')}<br>${fmt(l.total/NIGHTS)}/ніч · ≈ ${fmt(l.total/PEOPLE)} з людини<br>${l.dist}`
+  })), {aria:'Ціна житла за 3 ночі', ref:BUDGET, refLabel:'Бюджет 1 500 €', ticks: narrow?[0,1000,2000]:[0,500,1000,1500,2000], tickFmt:t=>t.toLocaleString('uk-UA').replace(/ /g,' ')+' €', valFmt:fmt, max:2150, padL: narrow?150:200});
 
-  document.getElementById('priceTable').innerHTML = '<table><thead><tr><th>Житло</th><th>Селище</th><th>Платформи</th><th class="num">4 ночі</th><th class="num">За ніч</th><th class="num">З людини (8)</th></tr></thead><tbody>' +
-    priced.map(l=>`<tr><td>${l.name}</td><td>${l.village}</td><td>${l.offers.map(o=>o.p+' '+fmt(o.total)).join('<br>')}</td><td class="num">${fmt(l.total)}</td><td class="num">${fmt(l.total/4)}</td><td class="num">${fmt(l.total/8)}</td></tr>`).join('') + '</tbody></table>';
+  document.getElementById('priceTable').innerHTML = '<table><thead><tr><th>Житло</th><th>Селище</th><th>Платформи</th><th class="num">3 ночі</th><th class="num">За ніч</th><th class="num">З людини (4)</th></tr></thead><tbody>' +
+    priced.map(l=>`<tr><td>${l.name}</td><td>${l.village}</td><td>${l.offers.map(o=>o.p+' '+fmt(o.total)).join('<br>')}</td><td class="num">${fmt(l.total)}</td><td class="num">${fmt(l.total/NIGHTS)}</td><td class="num">${fmt(l.total/PEOPLE)}</td></tr>`).join('') + '</tbody></table>';
+
+  hbar(document.getElementById('rentChart'), RENTALS.map(r=>({...r, color: r.alpy ? 'var(--s1)' : 'var(--s2)'})),
+    {aria:'Ціна прокату на 3 дні', ticks: narrow?[0,50,100]:[0,25,50,75,100], tickFmt:t=>t+' €', valFmt:fmt2, max:118, padL: narrow?140:170});
 
   const SPA = [
     {label:'Saint-Thomas 🇫🇷', value:10, fr:true, tip:'<b>Bains de Saint-Thomas</b>Басейни просто неба, 34–37 °C<br>10 € (з 01.2027). Сауна, хамам і джакузі ще +19 €<br>Авто ~1 год 40'},
@@ -547,37 +663,43 @@ drawCharts();
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(drawCharts, 150); });
 
 /* ---------- Calculator ---------- */
-const state = {house:'kotki', people:8, pass:278, transport:'andbus', spa:47};
+const state = {house:'maia', pass:199.5, transport:'andbus', rent:'auto', lesson:56, spa:47};
 const cHouse = document.getElementById('cHouse');
-cHouse.innerHTML = [...LISTINGS].sort((a,b)=>a.total-b.total).map(l=>`<option value="${l.id}">${l.name} — ${fmt(l.total)}${l.full?'':' (компроміс)'}</option>`).join('');
+cHouse.innerHTML = [...LISTINGS].sort((a,b)=>a.total-b.total).map(l=>`<option value="${l.id}">${l.name} (${l.village}) — ${fmt(l.total)}${l.total>BUDGET?' · понад бюджет':''}</option>`).join('');
 cHouse.addEventListener('change', e => { state.house = e.target.value; calc(); });
 document.querySelectorAll('.seg').forEach(seg => seg.addEventListener('click', e => {
   const b = e.target.closest('button'); if(!b) return;
   seg.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x===b));
   const k = seg.dataset.k, v = b.dataset.v;
-  state[k] = (k==='transport') ? v : +v; calc();
+  state[k] = (k==='transport' || k==='rent') ? v : +v; calc();
 }));
 function calc(){
-  const l = LISTINGS.find(x=>x.id===state.house), n = state.people;
-  const transport = state.transport==='transfer' ? 1230/n : state.transport==='andbus' ? 76 : state.transport==='bus' ? 72 : 0;
+  const l = LISTINGS.find(x=>x.id===state.house), r = RENT[l.area];
+  const transport = {andbus:87, andbusRT:76, bus:77, none:0}[state.transport];
+  const rent = state.rent==='auto' ? r.v : 0;
   const parts = [
-    {k:'Житло (4 ночі)', v:l.total/n, c:'var(--s1)'},
+    {k:'Житло (3 ночі ÷ 4)', v:l.total/PEOPLE, c:'var(--s1)'},
     {k:'Ски-пас', v:state.pass, c:'var(--s2)'},
     {k:'Дорога', v:transport, c:'var(--s3)'},
-    {k:'Спа', v:state.spa, c:'var(--s4)'},
+    {k:'Прокат і урок', v:rent+state.lesson, c:'var(--s4)'},
+    {k:'Спа', v:state.spa, c:'var(--axis)'},
   ];
   const tot = parts.reduce((a,p)=>a+p.v,0);
   document.getElementById('cTotal').innerHTML = fmt(tot) + ' <small>з людини</small>';
-  document.getElementById('cGroup').textContent = `≈ ${fmt(tot*n)} на всю групу з ${n} осіб`;
+  document.getElementById('cGroup').textContent = `≈ ${fmt(tot*PEOPLE)} на всіх чотирьох`;
   document.getElementById('cBar').innerHTML = parts.filter(p=>p.v>0).map(p=>`<div title="${p.k}: ${fmt(p.v)}" style="flex-grow:${p.v};background:${p.c}"></div>`).join('');
   document.getElementById('cBreak').innerHTML = parts.map(p=>`<div class="k"><i style="background:${p.c}"></i>${p.k}</div><div class="v">${p.v>0?fmt(p.v):'—'}</div>`).join('') +
     `<div class="k tot">Разом</div><div class="v tot">${fmt(tot)}</div>`;
   const notes = [];
-  if (state.transport==='andbus') notes.push('Andbus з аеропорту BCN до Soldeu: 45 € + 31 € (зворотний квиток) = 76 € з людини, без пересадок, ~4 год 15 хв.');
-  if (state.transport==='transfer') notes.push(`Приватний мінівен: ~615 € в один бік (Andorra Resorts, ціну не підтверджено; у Andbus 770 €). Туди й назад ${fmt(1230)} ÷ ${n}.`);
-  if (state.transport==='bus') notes.push('Direct Bus з аеропорту: 62 € туди й назад + автобус L3 до Soldeu ~5 € в кожен бік, з пересадкою в Andorra la Vella. З Sants виходить дешевше, ~64 € разом.');
-  if (state.transport==='none') notes.push('Дорогу не враховано: додайте власну оренду авто або переліт.');
-  if (l.total > BUDGET) notes.push(`Це житло на ${fmt(l.total-BUDGET)} дорожче за бюджет групи.`);
+  if (state.transport==='andbus') notes.push('Andbus: з T1 до житла 45 €, назад до Barcelona Diagonal 42 €. Без пересадок.');
+  if (state.transport==='andbusRT') notes.push('Andbus туди й назад з аеропорту: 45 € + 31 €. Назад приїжджаєте в T1, а не в місто.');
+  if (state.transport==='bus') notes.push('Direct Bus: T1 → Andorra la Vella 35 €, назад до Sants 32 €, плюс автобус L3 до Soldeu в кожен бік. Пересадка в Andorra la Vella.');
+  if (state.transport==='none') notes.push('Дорогу не враховано: додайте власну оренду авто.');
+  if (state.rent==='auto') notes.push(`Прокат: ${r.shop}, ${fmt2(r.v)} за 3 дні.`);
+  if (state.lesson===56 && (l.area==='pas' || l.area==='canillo' || l.area==='encamp')) notes.push('Груповий урок на 1 день буває лише в Soldeu та El Tarter, тож від цього житла туди треба доїхати.');
+  if (l.area==='pas') notes.push('Andbus до Pas de la Casa окремо не перевіряли.');
+  if (l.total > BUDGET) notes.push(`Це житло на ${fmt(l.total-BUDGET)} дорожче за бюджет.`);
+  if (l.unverified) notes.push('Ціну цього житла не перевірено.');
   notes.push(`Житло: найнижча ціна — ${l.offers[0].p}. Ціни Caldea взято за сезон 2025/26.`);
   document.getElementById('cNote').innerHTML = notes.join('<br>');
 }
@@ -585,19 +707,19 @@ calc();
 
 /* ---------- Villages ---------- */
 const VILLAGES = [
-  {n:'El Tarter', tag:'⭐ Рекомендуємо', lift:'Крісельні підйомники біля селища', vibe:'Тихо, апре-скі L\'Abarset', park:'Безкоштовні парковки', stock:5, price:3, night:2},
-  {n:'Soldeu', tag:'⭐ Рекомендуємо', lift:'Головна гондола в центрі', vibe:'Найбільше барів і ресторанів', park:'Платний паркінг (−50% у день, коли купуєте ски-пас)', stock:3, price:4, night:5},
-  {n:'Pas de la Casa', tag:'', lift:'Траси біля міста, 2 100 м', vibe:'Тусовки, duty-free', park:'Є', stock:1, price:2, night:5},
-  {n:'Canillo', tag:'', lift:'Гондола до El Forn', vibe:'Звичайне містечко, тихо', park:'Платний паркінг', stock:2, price:2, night:2},
-  {n:'Grau Roig', tag:'', lift:'Біля траси', vibe:'Лише готелі', park:'Безкоштовні парковки', stock:0, price:4, night:1},
-  {n:'Encamp', tag:'', lift:'Гондола Funicamp (довгий підйом)', vibe:'Місто, найдешевше', park:'Безкоштовний Funibus', stock:1, price:1, night:2},
+  {n:'Soldeu', tag:'⭐ Для новачків', lift:'Головна гондола, нагорі зона для новачків Espiolets', vibe:'Найбільше барів і ресторанів', learn:'Групові уроки на 1 день. Прокат від 58,51 €', stock:2, price:3, night:5},
+  {n:'El Tarter', tag:'⭐ Для новачків', lift:'Гондола і крісельні підйомники, зона Riba Escorxada', vibe:'Тихо, апре-скі L\'Abarset', learn:'Групові уроки на 1 день. Прокат від 58,51 €', stock:2, price:3, night:2},
+  {n:'Pas de la Casa', tag:'💸 Найдешевше', lift:'Траси біля міста, 2 100 м', vibe:'Тусовки, duty-free', learn:'Найдешевший прокат (від 41,30 €), але на 1-денний урок треба їхати', stock:1, price:1, night:5},
+  {n:'Canillo', tag:'', lift:'Гондола до зони Forn для новачків', vibe:'Звичайне містечко, тихо', learn:'Прокат від 72 €. Ransol поруч — це вже ближче до El Tarter', stock:2, price:2, night:2},
+  {n:'Encamp', tag:'', lift:'Гондола Funicamp (довгий підйом)', vibe:'Місто, найдешевше житло', learn:'Прокат від 58,51 €. До уроків їхати', stock:3, price:1, night:2},
+  {n:'Grau Roig', tag:'', lift:'Біля траси', vibe:'Лише готелі', learn:'Житла з 2 спальнями в бюджеті не знайшли', stock:0, price:4, night:1},
 ];
 const meter = v => '<div class="meter">' + [1,2,3,4,5].map(i=>`<span class="${i<=v?'on':''}"></span>`).join('') + '</div>';
 document.getElementById('villageCards').innerHTML = VILLAGES.map(v=>`<div class="card village">
   <div style="display:flex;justify-content:space-between;align-items:baseline"><h3>${v.n}</h3><span class="small" style="color:var(--accent);font-weight:600">${v.tag}</span></div>
-  <dl><dt>🚡 Доступ</dt><dd>${v.lift}</dd><dt>🎉 Атмосфера</dt><dd>${v.vibe}</dd><dt>🅿️ Паркінг</dt><dd>${v.park}</dd></dl>
+  <dl><dt>🚡 Доступ</dt><dd>${v.lift}</dd><dt>🎉 Атмосфера</dt><dd>${v.vibe}</dd><dt>🎿 Новачкам</dt><dd>${v.learn}</dd></dl>
   <div class="grid" style="grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px;font-size:12px;color:var(--ink-2)">
-    <div>Житло 4+ біля підйомника${meter(v.stock)}</div><div>Ціни${meter(v.price)}</div><div>Нічне життя${meter(v.night)}</div>
+    <div>Житло в бюджеті біля підйомника${meter(v.stock)}</div><div>Ціни${meter(v.price)}</div><div>Нічне життя${meter(v.night)}</div>
   </div></div>`).join('');
 
 /* ---------- Activities ---------- */
@@ -605,23 +727,18 @@ const ACTS = [
   {i:'🐕', n:'Собача упряжка', w:'Grau Roig', p:'від 84 €', d:'Від 2 осіб, ски-пас не потрібен.', c:['snow'], u:'https://www.grandvalira.com/en/experiences/mushing'},
   {i:'🐕', n:'Собача упряжка, 30 хв', w:'El Tarter', p:'від 53,50 €', d:'Потрібен ски-пас або пішохідний пас. До 3 осіб на санях.', c:['snow'], u:'https://www.grandvalira.com/en/experiences/mushing'},
   {i:'🥾', n:'Снігоступи, 2 год', w:'Canillo', p:'30,50 €', d:'14:00–16:00, від 12 років. З пішохідним пасом — 34,20 €.', c:['snow'], u:'https://www.grandvalira.com/en/experiences/snow-shoes'},
-  {i:'🥾', n:'Снігоступи, 3 год, за межами траси', w:'El Tarter', p:'61,50 €', d:'О 9:00, пн/ср/пт/нд. Підходять 31.01, 1.02 і 3.02.', c:['snow'], u:'https://www.grandvalira.com/en/experiences/snow-shoes'},
   {i:'🏍️', n:'Снігохід, 30 хв', w:'Grau Roig', p:'85 € / снігохід', d:'1–2 особи, водій від 18 років.', c:['snow'], u:'https://www.grandvalira.com'},
   {i:'🛷', n:'Snake Gliss — санний «потяг»', w:'Soldeu', p:'29,50 €', d:'О 16:30 біля гондоли, ~1 год. Весело всією групою.', c:['snow','evening'], u:'https://www.grandvalira.com'},
   {i:'🚲', n:'Arctic Bikes', w:'Soldeu', p:'35 €', d:'Велосипеди для снігу, 17:00–18:00, від 16 років.', c:['snow','evening'], u:'https://www.grandvalira.com'},
   {i:'🎢', n:'Màgic Gliss + зіплайн', w:'Canillo, Mon(t) Màgic', p:'від 18,50 €', d:'Гірські сани (3 спуски). Зіплайн 550 м — від 21 €.', c:['snow'], u:'https://www.grandvalira.com'},
-  {i:'🚡', n:'Пішохідний пас', w:'Будь-яка гондола', p:'динамічна ціна', d:'2 підйоми та 2 спуски за день. Можна піднятися до друзів на обід у гірський ресторан.', c:['snow'], u:'https://www.grandvalira.com'},
   {i:'🌙', n:'Нічні снігоступи + вечеря', w:'Grau Roig (Roc Roi)', p:'від 135 €', d:'Від 12 років, ~4 год.', c:['evening','snow'], u:'https://www.rocroi.com/es/actividades-nocturnas-andorra-grau-roig/s'},
   {i:'🌅', n:'Снігохід на заході сонця', w:'Grau Roig (Roc Roi)', p:'від 125 € / снігохід', d:'30 хв. 1 година — від 195 €.', c:['evening','snow'], u:'https://www.rocroi.com/es/actividades-nocturnas-andorra-grau-roig/s'},
   {i:'🧊', n:'Будівництво іглу', w:'Grau Roig (Roc Roi)', p:'від 36 €', d:'Командна розвага.', c:['snow'], u:'https://www.rocroi.com/es/actividades-nocturnas-andorra-grau-roig/s'},
-  {i:'🍻', n:'Апре-скі L\'Abarset', w:'El Tarter', p:'—', d:'Щодня 16:00–22:00. Вечірок до 2:00 на наші дати немає.', c:['evening'], u:'https://www.grandvalira.com/en/leisure-dining/apres-ski/dinners-mountain'},
+  {i:'🍻', n:'Апре-скі L\'Abarset', w:'El Tarter', p:'—', d:'Щодня 16:00–22:00.', c:['evening'], u:'https://www.grandvalira.com/en/leisure-dining/apres-ski/dinners-mountain'},
   {i:'🌃', n:'Нічне катання', w:'Pas de la Casa', p:'28,50 €', d:'Траса Tubs. Чи працює, залежить від погоди.', c:['evening'], u:'https://www.grandvalira.com'},
   {i:'🛍️', n:'Шопінг без ПДВ', w:'Andorra la Vella / Escaldes', p:'—', d:'Av. Meritxell, ТЦ Illa Carlemany (є кіно). Зручно поєднати з Caldea.', c:['city'], u:'https://www.visitandorra.com'},
   {i:'🏔️', n:'Оглядовий майданчик Roc del Quer', w:'Canillo', p:'6 €', d:'Скляна платформа над долиною, 10:00–16:00. Лише на авто.', c:['city'], u:'https://www.visitandorra.com'},
   {i:'⛪', n:'Sant Joan de Caselles та Meritxell', w:'Canillo', p:'безкоштовно', d:'Романська церква та головна святиня Андорри. Поруч автобусні зупинки.', c:['city'], u:'https://www.visitandorra.com'},
-  {i:'🚁', n:'Політ на гелікоптері', w:'Heliand', p:'360 € / 10 хв', d:'До 5 пасажирів, тобто ~72 € з людини.', c:['city'], u:'https://www.heliand.com'},
-  {i:'⛷️', n:'Приватний урок лиж', w:'Grandvalira', p:'від 130,50 € / 2 год', d:'+8 € за кожну додаткову людину. Потрібен повний денний ски-пас.', c:['learn'], u:'https://www.grandvalira.com/en/schools/ski-lessons'},
-  {i:'👥', n:'Груповий урок', w:'Grandvalira', p:'від 159 €', d:'3–5 днів по 3 год, від 12 років.', c:['learn'], u:'https://www.grandvalira.com/en/schools/ski-lessons'},
 ];
 function renderActs(f){
   document.getElementById('acts').innerHTML = ACTS.filter(a => f==='all' || a.c.includes(f)).map(a=>`<a class="card act" href="${a.u}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
@@ -633,22 +750,22 @@ renderActs('all'); wireChips('aFilters', renderActs);
 
 /* ---------- Map ---------- */
 if (window.L){
-  const map = L.map('map', {scrollWheelZoom:false}).setView([42.548, 1.625], 12);
+  const map = L.map('map', {scrollWheelZoom:false}).setView([42.555, 1.645], 12);
   // OSM and CARTO tile servers reject pages opened as a local file (no Referer / API key), so use Esri's keyless topo tiles.
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
     {maxZoom:18, attribution:'Tiles &copy; Esri, OpenStreetMap contributors'}).addTo(map);
   const pin = (emoji) => L.divIcon({className:'', html:`<div style="font-size:24px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))">${emoji}</div>`, iconSize:[28,28], iconAnchor:[14,14]});
   const P = [
-    ['🚡','Soldeu','Головна гондола, бари, ресторани',42.5766,1.6680],
-    ['🚡','El Tarter','Крісельні підйомники, L\'Abarset, безкоштовні парковки',42.5797,1.6520],
-    ['🚡','Canillo','Гондола до El Forn, Mon(t) Màgic',42.5671,1.5982],
+    ['🚡','Soldeu','Головна гондола, зона для новачків Espiolets, групові уроки',42.5766,1.6680],
+    ['🚡','El Tarter','Гондола, групові уроки, L\'Abarset',42.5797,1.6520],
+    ['🚡','Canillo','Гондола до зони Forn, Mon(t) Màgic',42.5671,1.5982],
     ['🚡','Grau Roig','Упряжки, снігоходи, Roc Roi',42.5330,1.7010],
-    ['🚡','Pas de la Casa','2 100 м, нічне катання, duty-free',42.5420,1.7330],
+    ['🚡','Pas de la Casa','2 100 м, найдешевший прокат, duty-free',42.5420,1.7330],
     ['🚡','Encamp','Гондола Funicamp',42.5360,1.5830],
     ['🧖','Caldea','Термальний спа-комплекс, вечірній вхід 19:00–22:00',42.5116,1.5383],
-    ['🛍️','Andorra la Vella','Шопінг на Av. Meritxell',42.5078,1.5211],
+    ['🛍️','Andorra la Vella','Шопінг на Av. Meritxell, Direct Bus',42.5078,1.5211],
   ];
-  LISTINGS.forEach(l => P.push([l.full?'🏠':'🏢', `${l.name} · ${fmt(l.total)}`, `${l.village} · ${l.dist}<br>${l.offers.map(o=>`<a href="${o.url}" target="_blank" rel="noopener">${o.p} ${fmt(o.total)}</a>`).join(' · ')}`, l.ll[0], l.ll[1]]));
+  LISTINGS.forEach(l => P.push([l.total<=BUDGET?'🏠':'🏚️', `${l.name} · ${fmt(l.total)}`, `${l.village} · ${l.dist}<br>${l.offers.map(o=>`<a href="${o.url}" target="_blank" rel="noopener">${o.p} ${fmt(o.total)}</a>`).join(' · ')}`, l.ll[0], l.ll[1]]));
   P.forEach(([e,t,d,la,lo]) => L.marker([la,lo],{icon:pin(e), title:t}).addTo(map).bindPopup(`<b>${t}</b><br>${d}`));
 } else {
   document.getElementById('map').innerHTML = '<p style="padding:20px">Мапа не завантажилася. Потрібен інтернет.</p>';
@@ -656,19 +773,17 @@ if (window.L){
 
 /* ---------- Checklist ---------- */
 const TODO = [
-  'Погодити дати 31.01–04.02.2027 і точну кількість людей',
-  'Обрати житло з групою (фаворити: Xalet Kotki 1 960 €, Jacuzzi AndStay на Booking 2 490 €)',
-  'Написати господарю Xalet Kotki: туристичний збір, шафка для лиж, як дійти до гондоли Canillo',
-  'Порівняти ціну на Booking і Airbnb перед оплатою (той самий будинок може коштувати на 400 € менше)',
-  'Забронювати житло',
-  'Купити Andbus BCN ⇄ Soldeu (76 € туди й назад) і подзвонити їм щодо 8 пар лиж: +376 803 789',
-  'Купити ски-паси онлайн заздалегідь (до −15%)',
-  'Купити вечірні квитки в Caldea більш ніж за 96 год',
-  'Подзвонити в Sport Wellness (+376 870 510) і спитати ціну',
-  'Забронювати активності для тих, хто не катається',
-  'Прокат спорядження та, за потреби, інструктор',
+  'Обрати житло разом (фаворити: Maia Pedrous у Pas de la Casa 944 €, P&C Areny у Canillo 1 015 €, VM Molleres у Soldeu 1 480 €)',
+  'Перед оплатою увійти в Booking (Genius дає ~10%) і порівняти з Airbnb',
+  'Забронювати житло. Безкоштовне скасування: Maia до 31.12, Areny до 16.01',
+  'Купити Andbus: сб 30.01 з T1 о 14:45 і вт 02.02 із Soldeu до Diagonal',
+  'Купити ски-паси на 31.01–02.02 онлайн (199,50 € замість 208,50 €)',
+  'Забронювати прокат на Alpy і перевірити суму в кошику',
+  'Записатися на груповий урок для новачків на 31.01 (від 56 €, Soldeu або El Tarter)',
+  'Купити вечірні квитки в Caldea більш ніж за 96 год і уточнити, чи працює зовнішня лагуна',
+  'Зібрати окуляри, рукавиці, термобілизну — їх немає в прокаті',
 ];
-const KEY = 'andorra-todo-v2';
+const KEY = 'andorra-todo-v3';
 const done = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
 function renderTodo(){
   document.getElementById('todoList').innerHTML = TODO.map((t,i)=>`<li><input type="checkbox" id="t${i}" ${done.has(i)?'checked':''}><span><label for="t${i}">${t}</label></span></li>`).join('');
